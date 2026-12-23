@@ -1,181 +1,785 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>ElitePips</title>
-<meta name="description" content="Answer one quick question to join free Forex signals on Telegram. Limited access available!"/>
-<meta name="theme-color" content="#001022">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Gujarati Trader (Jiga Bhai) // Official Terminal</title>
+  <link rel="preconnect" href="https://connect.facebook.net" crossorigin />
 
-<!-- Meta Pixel (left as-is) -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1593721464926438');
-fbq('track', 'PageView');
-</script>
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1663969651258564');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1663969651258564&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
-<style>
-:root{
-  --accent1:#ff7a00; /* warm FOMO accent */
-  --accent2:#ff4d00;
-  --text:#e6eefb;
-  --muted:#bfcfe6;
-  --card-bg:rgba(6,8,15,0.9);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%}
-body{
-  background:linear-gradient(160deg,#001022,#002a4a);
-  display:flex;align-items:center;justify-content:center;
-  padding:18px;color:var(--text);
-  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;
-}
-.container{
-  width:100%;max-width:640px;
-  background:var(--card-bg);
-  border-radius:14px;padding:20px;
-  box-shadow:0 24px 60px rgba(0,10,30,0.6);
-  position:relative;overflow:hidden;color:var(--text);
-}
-.progressWrap{display:flex;align-items:center;gap:10px;margin-bottom:14px}
-.progress{flex:1;height:9px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden}
-.progress>i{display:block;height:100%;background:linear-gradient(90deg,var(--accent1),var(--accent2));width:0;transition:width .45s ease}
-.progressNum{min-width:44px;text-align:right;color:var();font-weight:700;font-size:13px}
-.question{animation:fadeIn .32s ease;text-align:center;margin-bottom:14px}
-@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
-.hype{
-  display:inline-block;padding:10px 14px;border-radius:12px;font-weight:900;font-size:20px;
-  background:linear-gradient(90deg,#ffd9b3,#ffb48a);color:#1b0520;
-  box-shadow:0 8px 30px rgba(255,120,0,0.12);
-}
-.hype.small{font-size:16px;padding:8px 12px}
-.pulse{animation:pulse 1.6s infinite}
-@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.03)}100%{transform:scale(1)}}
-.options{display:flex;flex-direction:column;gap:10px;margin-top:12px}
-.option{
-  background:rgba(255,255,255,0.02);
-  border-radius:12px;padding:12px 14px;cursor:pointer;font-weight:800;text-align:center;
-  border:1px solid rgba(255,255,255,0.04);
-  box-shadow:0 8px 30px rgba(0,0,0,0.5);
-  transition:transform .16s,box-shadow .16s,background .16s;
-}
-.option:hover{transform:translateY(-6px);box-shadow:0 18px 46px rgba(255,90,0,0.12);background:linear-gradient(90deg,rgba(255,90,0,0.08),rgba(255,150,0,0.06));}
-.option.selected{background:linear-gradient(90deg,rgba(255,120,0,0.18),rgba(255,60,0,0.12));color:#fff;transform:translateY(-8px)}
-.thankyou{text-align:center;padding:6px}
-.thank-h{font-size:20px;margin:6px 0;font-weight:900}
-.thank-sub{color:var();margin-bottom:12px}
-.join-btn{
-  display:inline-block;position:relative;overflow:hidden;
-  background:linear-gradient(90deg,#ff7a00,#ff4d00);
-  color:#fff;padding:12px 18px;border-radius:12px;font-weight:900;text-decoration:none;
-  box-shadow:0 14px 40px rgba(255,90,0,0.18);
-}
-.join-btn::after{content:'';position:absolute;left:-50%;top:0;width:40%;height:100%;background:linear-gradient(120deg,rgba(255,255,255,0)0%,rgba(255,255,255,0.14)50%,rgba(255,255,255,0)100%);transform:skewX(-20deg);filter:blur(6px);animation:shine 3.4s linear infinite}
-@keyframes shine{0%{left:-60%}100%{left:120%}}
-.fomo{background:linear-gradient(90deg,#ffe6d6,#ffd0b3);color:#2b0a00;padding:8px 12px;border-radius:10px;font-weight:800;display:inline-block;margin:10px 0;font-size:13px}
-.small{font-size:13px;color:var();margin-top:8px}
-.row{display:flex;gap:10px;justify-content:center;margin-top:12px}
-.btn-ghost{padding:10px 14px;border-radius:10px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--text);font-weight:700;text-decoration:none;cursor:pointer}
-@media (max-width:520px){.container{padding:14px}.hype{font-size:18px}}
-</style>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    :root {
+      --bg: #030508;
+      --panel: #090d14;
+      --cyan: #00f0ff;
+      --cyan-dim: rgba(0, 240, 255, 0.14);
+      --amber: #ffae00;
+      --amber-dim: rgba(255, 174, 0, 0.14);
+      --text: #f1f5f9;
+      --muted: #7c8da6;
+      --line: rgba(0, 240, 255, 0.18);
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -15%, rgba(0, 240, 255, 0.16), transparent 60%),
+        radial-gradient(circle at 15% 85%, rgba(255, 174, 0, 0.08), transparent 45%),
+        linear-gradient(rgba(0, 240, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(0, 240, 255, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 12px 64px;
+      color: var(--text);
+      overflow-x: hidden;
+    }
+
+    /* Futuristic HUD Shell with Chamfered Corners */
+    .hud-shell {
+      width: 100%;
+      max-width: 400px;
+      position: relative;
+      background: linear-gradient(165deg, rgba(13, 20, 31, 0.96) 0%, rgba(6, 9, 15, 0.98) 100%);
+      border: 1px solid var(--line);
+      clip-path: polygon(
+        18px 0%, 100% 0%, 100% calc(100% - 18px),
+        calc(100% - 18px) 100%, 0% 100%, 0% 18px
+      );
+      padding: 18px 16px 16px;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.9), 0 0 35px rgba(0, 240, 255, 0.08);
+      overflow: hidden;
+      animation: bootUp 0.45s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    /* Ambient Scanning Line */
+    .hud-shell::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--cyan), transparent);
+      opacity: 0.45;
+      animation: scan 4.5s linear infinite;
+      pointer-events: none;
+    }
+
+    @keyframes scan {
+      0% { top: -4px; }
+      100% { top: 104%; }
+    }
+
+    @keyframes bootUp {
+      from { opacity: 0; transform: translateY(16px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Top System Bar */
+    .sys-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cyan);
+      padding-bottom: 10px;
+      margin-bottom: 16px;
+      border-bottom: 1px dashed rgba(0, 240, 255, 0.22);
+    }
+
+    .sys-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .signal-dot {
+      width: 7px;
+      height: 7px;
+      background: var(--cyan);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--cyan);
+      animation: blink 1.3s infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+
+    .sys-tag {
+      color: var(--amber);
+      background: var(--amber-dim);
+      border: 1px solid rgba(255, 174, 0, 0.35);
+      padding: 2px 8px;
+      border-radius: 3px;
+    }
+
+    /* Hero Center Layout */
+    .hero {
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .radar-wrap {
+      position: relative;
+      width: 96px;
+      height: 96px;
+      margin: 0 auto 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .radar-ring {
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      border: 1.5px solid rgba(0, 240, 255, 0.35);
+      border-top-color: var(--cyan);
+      border-bottom-color: var(--amber);
+      animation: spin 6s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .avatar-img {
+      width: 82px;
+      height: 82px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+      background: #0d141f;
+      border: 2px solid #030508;
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.25);
+    }
+
+    .verified-chip {
+      position: absolute;
+      bottom: 2px;
+      right: 4px;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--cyan);
+      color: #030508;
+      border: 2.5px solid #090d14;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-title {
+      font-size: 1.55rem;
+      font-weight: 900;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: linear-gradient(90deg, #ffffff 0%, #7dd3fc 50%, #00f0ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.1;
+    }
+
+    .hero-subname {
+      display: inline-block;
+      margin-top: 5px;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--amber);
+    }
+
+    .hero-desc {
+      margin-top: 7px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+      padding: 0 6px;
+    }
+
+    /* Futuristic Module List */
+    .modules {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-bottom: 14px;
+    }
+
+    .mod-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 9px 11px;
+      background: rgba(255, 255, 255, 0.025);
+      border-left: 3px solid var(--cyan);
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      border-right: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .mod-row.amber {
+      border-left-color: var(--amber);
+    }
+
+    .mod-left {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .mod-idx {
+      font-size: 10px;
+      font-weight: 800;
+      color: var(--cyan);
+      letter-spacing: 0.05em;
+    }
+
+    .mod-row.amber .mod-idx {
+      color: var(--amber);
+    }
+
+    .mod-status {
+      font-size: 9.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64748b;
+    }
+
+    /* Terminal Security Check */
+    .sec-gate {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 12px;
+      background: rgba(0, 240, 255, 0.04);
+      border: 1px solid rgba(0, 240, 255, 0.25);
+      cursor: pointer;
+      user-select: none;
+      margin-bottom: 11px;
+      transition: all 0.2s ease;
+    }
+
+    .sec-gate:hover {
+      background: rgba(0, 240, 255, 0.09);
+    }
+
+    .sec-gate.verified {
+      border-color: var(--cyan);
+      background: rgba(0, 240, 255, 0.14);
+      box-shadow: inset 0 0 18px rgba(0, 240, 255, 0.12);
+    }
+
+    .sec-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-box {
+      width: 20px;
+      height: 20px;
+      border: 2px solid var(--cyan);
+      background: #030508;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .sec-gate.verified .sec-box {
+      background: var(--cyan);
+    }
+
+    .sec-check {
+      width: 13px;
+      height: 13px;
+      color: #030508;
+      opacity: 0;
+      transform: scale(0.4);
+      transition: all 0.18s ease;
+    }
+
+    .sec-gate.verified .sec-check {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .sec-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: #f8fafc;
+    }
+
+    .sec-badge {
+      font-size: 9px;
+      font-weight: 800;
+      color: var(--cyan);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    /* Sci-Fi CTA Button */
+    .cta-btn {
+      width: 100%;
+      border: none;
+      clip-path: polygon(10px 0%, 100% 0%, calc(100% - 10px) 100%, 0% 100%);
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      font-size: 0.96rem;
+      font-weight: 900;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #030508;
+      background: linear-gradient(90deg, #00f0ff 0%, #38bdf8 100%);
+      cursor: pointer;
+      transition: transform 0.15s ease, filter 0.2s ease;
+    }
+
+    .cta-btn.locked {
+      background: #1a2230;
+      color: #64748b;
+    }
+
+    .cta-btn.unlocked {
+      animation: neonPulse 2s ease-in-out infinite;
+    }
+
+    @keyframes neonPulse {
+      0%, 100% { filter: drop-shadow(0 0 8px rgba(0, 240, 255, 0.35)); }
+      50% { filter: drop-shadow(0 0 18px rgba(0, 240, 255, 0.75)); }
+    }
+
+    .cta-btn:active {
+      transform: scale(0.98);
+    }
+
+    .verify-error {
+      display: none;
+      text-align: center;
+      font-size: 11px;
+      color: var(--amber);
+      margin-top: 8px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .footer-meta {
+      margin-top: 12px;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #475569;
+    }
+
+    /* Disclaimer */
+    .disclaimer {
+      margin-top: 12px;
+      padding-top: 10px;
+      border-top: 1px dashed rgba(255, 255, 255, 0.08);
+      font-size: 8.5px;
+      line-height: 1.45;
+      color: #475569;
+      text-align: center;
+    }
+
+    .disclaimer p + p {
+      margin-top: 4px;
+    }
+
+    .hp-trap {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Floating Promo Trigger */
+    .promo-fab {
+      position: fixed;
+      right: 12px;
+      bottom: 12px;
+      z-index: 900;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #090d14;
+      border: 1px solid rgba(255, 174, 0, 0.5);
+      color: #f8fafc;
+      padding: 7px 11px;
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.8);
+    }
+
+    .promo-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--amber);
+      border-radius: 50%;
+      box-shadow: 0 0 8px var(--amber);
+      animation: blink 1.3s infinite;
+    }
+
+    .promo-fab .highlight {
+      color: var(--amber);
+    }
+
+    /* Promo Modal */
+    .promo-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1000;
+      background: rgba(0, 0, 0, 0.82);
+      backdrop-filter: blur(4px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .promo-overlay.active {
+      display: flex;
+    }
+
+    .promo-modal {
+      width: 100%;
+      max-width: 320px;
+      background: #090d14;
+      border: 1px solid rgba(255, 174, 0, 0.45);
+      clip-path: polygon(14px 0%, 100% 0%, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0% 100%, 0% 14px);
+      padding: 20px 16px 16px;
+      position: relative;
+      text-align: center;
+    }
+
+    .promo-close {
+      position: absolute;
+      top: 8px;
+      right: 10px;
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    .promo-tag {
+      display: inline-block;
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--amber);
+      border: 1px solid rgba(255, 174, 0, 0.35);
+      padding: 2px 8px;
+      margin-bottom: 10px;
+    }
+
+    .promo-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 6px;
+    }
+
+    .promo-desc {
+      font-size: 11.5px;
+      color: var(--muted);
+      line-height: 1.45;
+      margin-bottom: 14px;
+    }
+
+    .promo-tg-btn {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      text-decoration: none;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      font-weight: 900;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #030508;
+      background: linear-gradient(90deg, #ffae00, #ffd166);
+    }
+  </style>
 </head>
-
 <body>
-<main class="container" id="card">
-  <div class="progressWrap">
-    <div class="progress"><i id="bar"></i></div>
-    <div class="progressNum" id="progNum">0%</div>
-  </div>
 
-  <div id="q-box">
-    <!-- Single question will be rendered here -->
-  </div>
-</main>
+  <main class="hud-shell">
+    <input type="text" id="bot_trap" class="hp-trap" tabindex="-1" autocomplete="off" aria-hidden="true" />
 
-<script>
-const telegramLink="https://t.me/+ZrjDtoQ9Tgw3ZWQ1"; // keep your link
-let answered=false;
-const qBox=document.getElementById('q-box'), bar=document.getElementById('bar'), progNum=document.getElementById('progNum');
-
-function renderSingleQuestion(){
-  qBox.innerHTML = `
-    <div class="question">
-      <div class="hype pulse">🔥 LIVE Forex signals — traders are booking profits now!</div>
-      <div style="height:10px"></div>
-      <div class="options">
-        <div class="option" data-val="yes">Yes — send me live signals</div>
-        <div class="option" data-val="no">No — not right now</div>
+    <!-- Top Terminal Status -->
+    <div class="sys-bar">
+      <div class="sys-left">
+        <span class="signal-dot"></span>
+        <span>Channel: Active</span>
       </div>
-      <div class="small">Tap one — it only takes a second. Limited spots available.</div>
+      <span class="sys-tag">Free Access</span>
     </div>
-  `;
-  updateProgress(0);
-  document.querySelectorAll('.option').forEach(o=>o.addEventListener('click',onChooseSingle));
-}
 
-function updateProgress(pct){
-  bar.style.width = pct + "%";
-  progNum.textContent = pct + "%";
-}
-
-function onChooseSingle(ev){
-  if(answered) return;
-  answered=true;
-  const el = ev.currentTarget;
-  const val = el.getAttribute('data-val');
-  document.querySelectorAll('.option').forEach(o=>o.classList.remove('selected'));
-  el.classList.add('selected');
-  setTimeout(()=>{ updateProgress(100); showResultFor(val); },220);
-}
-
-function sendSubscribe(eventName, payload){
-  try{ fbq('track', eventName, payload || {}); }catch(e){}
-}
-
-function showResultFor(val){
-  if(val === 'yes'){
-    qBox.innerHTML = `
-      <div class="thankyou">
-        <div class="hype small">You're moments away from live signals 🚀</div>
-        <div class="thank-sub">Join now to get instant trade alerts and setups used by active members.</div>
-        <div><span class="fomo">⚡ Limited VIP spots — join before it fills up!</span></div>
-        <div class="row" style="margin-top:14px">
-          <a id="joinBtn" class="join-btn" href="${telegramLink}" target="_blank" rel="noopener">Join Telegram Now →</a>
-        </div>
-        <div class="count" style="margin-top:12px">Redirecting in <span id="count">7</span>s...</div>
+    <!-- Center Hero Profile -->
+    <div class="hero">
+      <div class="radar-wrap">
+        <div class="radar-ring"></div>
+        <img
+          src="Gujrati.jpeg"
+          alt="Gujarati Trader (Jiga Bhai)"
+          class="avatar-img"
+          loading="eager"
+          decoding="async"
+          onerror="this.onerror=null; this.src='https://placehold.co/200x200/090d14/00f0ff?text=GT';"
+        />
+        <span class="verified-chip" title="Verified Channel">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </span>
       </div>
-    `;
-    sendSubscribe('Subscribe', {interested: 'yes'});
-    let t=7; const count=document.getElementById('count');
-    const timer=setInterval(()=>{ t--; if(count) count.textContent = t; if(t<=0){ clearInterval(timer); sendSubscribe('CompleteRegistration',{interested:'yes'}); window.location.href = telegramLink; } },1000);
-    setTimeout(()=>{ const jb=document.getElementById('joinBtn'); if(jb) jb.addEventListener('click',()=>sendSubscribe('SubscribeClick',{interested:'yes'})); },50);
-  } else {
-    qBox.innerHTML = `
-      <div class="thankyou">
-        <div class="hype small">No problem — take your time 🙂</div>
-        <div class="thank-sub">We have free guides and community resources if you want to explore later.</div>
-        <div class="row">
-          <button id="backBtn" class="btn-ghost">Back</button>
-          <a id="learnBtn" class="join-btn" href="${telegramLink}" target="_blank" rel="noopener">See Resources →</a>
-        </div>
-        <div class="small">You can always come back and join the signals later.</div>
-      </div>
-    `;
-    sendSubscribe('Subscribe', {interested: 'no'});
-    setTimeout(()=>{ const bb=document.getElementById('backBtn'); if(bb) bb.addEventListener('click', ()=>{ answered=false; renderSingleQuestion(); }); },50);
-    setTimeout(()=>{ const lb=document.getElementById('learnBtn'); if(lb) lb.addEventListener('click', ()=>sendSubscribe('LearnClick',{interested:'no'})); },50);
-  }
-}
+      <h1 class="hero-title">Gujarati Trader</h1>
+      <span class="hero-subname">[ Jiga Bhai ]</span>
+      <p class="hero-desc">High-precision market insights, price action breakdowns &amp; disciplined risk management updates on Telegram.</p>
+    </div>
 
-// initial render
-renderSingleQuestion();
-</script>
+    <!-- Futuristic Stacked Modules -->
+    <div class="modules">
+      <div class="mod-row">
+        <div class="mod-left">
+          <span class="mod-idx">01</span>
+          <span>Daily Market Analysis</span>
+        </div>
+        <span class="mod-status">Live</span>
+      </div>
+      <div class="mod-row amber">
+        <div class="mod-left">
+          <span class="mod-idx">02</span>
+          <span>Price Action &amp; Chart Learning</span>
+        </div>
+        <span class="mod-status">Core</span>
+      </div>
+      <div class="mod-row">
+        <div class="mod-left">
+          <span class="mod-idx">03</span>
+          <span>Risk Management Insights</span>
+        </div>
+        <span class="mod-status">Pro</span>
+      </div>
+    </div>
+
+    <!-- Anti-Bot Gate -->
+    <div id="humanCheck" class="sec-gate" role="checkbox" aria-checked="false" tabindex="0">
+      <div class="sec-left">
+        <div class="sec-box">
+          <svg class="sec-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <span id="humanLabel" class="sec-label">Verify you are human</span>
+      </div>
+      <span class="sec-badge">Anti-Bot</span>
+    </div>
+
+    <!-- Sci-Fi Join CTA -->
+    <button id="joinTgBtn" type="button" class="cta-btn locked">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+      </svg>
+      <span id="btnText">Unlock Telegram Link</span>
+    </button>
+    <div id="verifyError" class="verify-error">Tick the verification box above first.</div>
+
+    <div class="footer-meta">
+      <span>Encrypted Link</span>
+      <span>•</span>
+      <span>Instant Approval</span>
+      <span>•</span>
+      <span>Telegram</span>
+    </div>
+
+    <!-- Disclaimer -->
+    <div class="disclaimer">
+      <p><strong>Disclaimer:</strong> Strictly for educational &amp; informational purposes only. We are not SEBI registered advisors and do not provide buy/sell recommendations or guaranteed returns.</p>
+      <p>This site is not a part of the Facebook&trade; website or Facebook&trade; Inc., and is NOT endorsed by Facebook&trade; in any way.</p>
+    </div>
+  </main>
+
+  <!-- Floating Promo Badge -->
+  <button type="button" id="openPromoBtn" class="promo-fab" aria-haspopup="dialog" aria-controls="promoModal">
+    <span class="promo-dot"></span>
+    <span>Ads by <span class="highlight">Digital Ads Experts</span></span>
+  </button>
+
+  <!-- Promo Modal -->
+  <div id="promoModal" class="promo-overlay" role="dialog" aria-modal="true" aria-labelledby="promoTitle">
+    <div class="promo-modal">
+      <button type="button" id="closePromoBtn" class="promo-close" aria-label="Close popup">&times;</button>
+      <div class="promo-tag">Promoted</div>
+      <h2 id="promoTitle" class="promo-title">Digital Ads Experts</h2>
+      <p class="promo-desc">Grow your Telegram channel, generate high-converting leads &amp; scale your business with expert Meta &amp; Google Ads campaigns.</p>
+      <a href="https://t.me/+gJjF1IpPGOAxN2Y9" target="_blank" rel="noopener noreferrer" class="promo-tg-btn">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M20.665 3.717l-17.73 6.837c-1.21.486-1.203 1.161-.222 1.462l4.552 1.42 10.532-6.645c.498-.303.953-.14.579.192l-8.533 7.701h-.002l.002.001-.314 4.692c.46 0 .663-.211.921-.46l2.211-2.15 4.599 3.397c.848.467 1.457.227 1.668-.785l3.019-14.228c.309-1.239-.473-1.8-1.282-1.434z"/>
+        </svg>
+        <span>Join Digital Ads Experts</span>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const pageLoadTime = Date.now();
+      const MIN_DWELL_MS = 900;
+      const encodedLink = "aHR0cHM6Ly90Lm1lLys0X0JfQnFyYkxrSTJNRGMx"; // https://t.me/+4_B_BqrbLkI2MDc1
+
+      const checkBox = document.getElementById("humanCheck");
+      const humanLabel = document.getElementById("humanLabel");
+      const joinBtn = document.getElementById("joinTgBtn");
+      const btnText = document.getElementById("btnText");
+      const errorMsg = document.getElementById("verifyError");
+      const botTrap = document.getElementById("bot_trap");
+
+      let isVerified = false;
+      let hasPointerMoved = false;
+
+      ["mousemove", "touchstart", "pointerdown"].forEach(function (evt) {
+        window.addEventListener(evt, function () {
+          hasPointerMoved = true;
+        }, { once: true, passive: true });
+      });
+
+      function isBotEnvironment(e) {
+        if (botTrap && botTrap.value !== "") return true;
+        if (navigator.webdriver) return true;
+        if (!e || !e.isTrusted) return true;
+        return false;
+      }
+
+      checkBox.addEventListener("click", function (e) {
+        if (isBotEnvironment(e)) return;
+        if (Date.now() - pageLoadTime < MIN_DWELL_MS && !hasPointerMoved) {
+          errorMsg.textContent = "Please wait a moment and try again.";
+          errorMsg.style.display = "block";
+          return;
+        }
+
+        isVerified = true;
+        checkBox.classList.add("verified");
+        checkBox.setAttribute("aria-checked", "true");
+        humanLabel.textContent = "Access Verified ✓";
+        errorMsg.style.display = "none";
+
+        joinBtn.classList.remove("locked");
+        joinBtn.classList.add("unlocked");
+        btnText.innerHTML = "JOIN Telegram Now &rarr;";
+      });
+
+      checkBox.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          checkBox.click();
+        }
+      });
+
+      joinBtn.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (isBotEnvironment(e)) return;
+
+        if (!isVerified) {
+          errorMsg.textContent = "Tick the verification box above first.";
+          errorMsg.style.display = "block";
+          checkBox.style.borderColor = "#ffae00";
+          setTimeout(function () {
+            checkBox.style.borderColor = "";
+          }, 1200);
+          return;
+        }
+
+        if (typeof fbq === "function") {
+          fbq("track", "Lead", { content_name: "Gujarati Trader Jiga Bhai Telegram Join" });
+        }
+
+        window.open(atob(encodedLink), "_blank", "noopener,noreferrer");
+      });
+
+      // Promo Modal Logic
+      const openPromoBtn = document.getElementById("openPromoBtn");
+      const closePromoBtn = document.getElementById("closePromoBtn");
+      const promoModal = document.getElementById("promoModal");
+
+      openPromoBtn.addEventListener("click", function () {
+        promoModal.classList.add("active");
+      });
+
+      closePromoBtn.addEventListener("click", function () {
+        promoModal.classList.remove("active");
+      });
+
+      promoModal.addEventListener("click", function (e) {
+        if (e.target === promoModal) {
+          promoModal.classList.remove("active");
+        }
+      });
+
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape" && promoModal.classList.contains("active")) {
+          promoModal.classList.remove("active");
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
